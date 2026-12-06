@@ -1,0 +1,80 @@
+:root {
+    font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+
+    --primary: #FFCD11;
+    --primary-hover: #E6B800;
+    --secondary: #F58220;
+
+    --dark: #171717;
+    --dark-secondary: #242424;
+    --steel: #34383D;
+
+    --background: #F4F4F2;
+    --surface: #FFFFFF;
+    --border: #E0E0DE;
+
+    --text: #171717;
+    --text-muted: #737373;
+
+    --success: #15803D;
+    --warning: #EA580C;
+    --danger: #DC2626;
+
+    --radius: 6px;
+
+    color: var(--text);
+    background: var(--background);
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    min-height: 100vh;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.6;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+#root {
+    min-height: 100vh;
+}
+
+::selection {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+:focus-visible {
+    outline: 2px solid var(--secondary);
+    outline-offset: 3px;
+}

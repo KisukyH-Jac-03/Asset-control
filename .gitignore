@@ -17,3 +17,26 @@ coverage/
 Thumbs.db
 .vscode/*
 !.vscode/extensions.json
+
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.*
+!.env.example
+
+# Compilación
+dist/
+build/
+
+# Archivos temporales
+*.log
+*.tmp
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
